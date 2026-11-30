@@ -4,7 +4,7 @@
 //--------------------------------------------------------------------------
 
 // Cache version
-var CACHE_VERSION = '1.1'
+var CACHE_VERSION = '1.4'
 
 // Cache name
 var CACHE_NAME = 'nori-'+self.registration.scope+'-v'+CACHE_VERSION;

@@ -130,9 +130,12 @@
 .kino-hero p{color:#f3ffe7}
 .kino-hero__genre{color:#e1f6b4!important}
 .film-card__buy,.kino-section__head a,.kino-back,.cart-line__remove{color:#2c6945!important}
-.promo-panel{background:#e7efd8}
-.promo-panel__timer div{background:#315945;color:#f4ffd2}
-.promo-panel__timer span{color:#ededdb}
+.promo-panel{display:grid;grid-template-columns:minmax(0,1fr);background:#e7efd8}
+#countDown.promo-panel__timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-self:start;width:100%;max-width:360px;margin:0;padding:0;gap:clamp(4px,1.5vw,12px)}
+#countDown.promo-panel__timer>div{display:grid;place-items:center;width:auto;min-width:0;margin:0;padding:8px 2px;border:0;background:#315945;color:#f4ffd2;text-align:center;font-variant-numeric:tabular-nums}
+#countDown.promo-panel__timer span{color:#ededdb;font-weight:600;font-size:clamp(8px,2.4vw,10px);overflow-wrap:anywhere}
+.promo-panel__timer>p{grid-column:1/-1;margin:0}
+@media(min-width:760px){.promo-panel{grid-template-columns:minmax(0,1fr) minmax(0,360px)}}
 .kino-form input:not([type=radio],[type=checkbox]),.kino-form textarea,.film-filters button{background:#f9fbf3;border-color:#9cac91;color:#1c382a}
 .review-ring__avatar{background:#315945;border-color:#93b263}
 .review-story .modal-content{background:#244735}
